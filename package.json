@@ -65,7 +65,7 @@
     "vite": "^8.3.8"
   },
   "peerDependencies": {
-    "@nextcloud/timezones": "^1.1.0",
+    "@nextcloud/timezones": "^2.0.0",
     "ical.js": "^2.2.1"
   },
   "babel": {
