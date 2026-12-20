@@ -90,6 +90,15 @@
     "clearMocks": true,
     "setupFiles": [
       "./tests/assets/loader.js"
+    ],
+    "moduleNameMapper": {
+      "^@nextcloud/timezones$": "<rootDir>/node_modules/@nextcloud/timezones/dist/index.mjs"
+    },
+    "transform": {
+      "^.+\\.m?js$": "babel-jest"
+    },
+    "transformIgnorePatterns": [
+      "/node_modules/(?!@nextcloud/timezones/)"
     ]
   },
   "browserslist": [
