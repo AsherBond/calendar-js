@@ -27,8 +27,8 @@
     "test:coverage": "TZ=UTC jest --coverage",
     "test:types": "npm run build && npm run check:types",
     "check:types": "node tests/types/check.mjs",
-    "changelog": "conventional-changelog -p angular -n changelog.config.js -i CHANGELOG.md -s",
-    "changelog:full": "conventional-changelog -p angular -n changelog.config.js -i CHANGELOG.md -s -r 0"
+    "changelog": "conventional-changelog -n changelog.config.js -i CHANGELOG.md -s",
+    "changelog:full": "conventional-changelog -n changelog.config.js -i CHANGELOG.md -s -r 0"
   },
   "repository": {
     "type": "git",
