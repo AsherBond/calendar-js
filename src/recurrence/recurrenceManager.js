@@ -1,4 +1,4 @@
-/**
+/*!
  * @copyright Copyright (c) 2019 Georg Ehrke
  *
  * @author Georg Ehrke <georg-nextcloud@ehrke.email>
@@ -18,6 +18,7 @@
  * You should have received a copy of the GNU Affero General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
+
 import Property from '../properties/property.js'
 import { uc } from '../helpers/stringHelper.js'
 import DateTimeValue from '../values/dateTimeValue.js'

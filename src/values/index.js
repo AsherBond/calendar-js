@@ -1,4 +1,4 @@
-/**
+/*!
  * @copyright Copyright (c) 2019 Georg Ehrke
  *
  * @author Georg Ehrke <georg-nextcloud@ehrke.email>
@@ -20,6 +20,7 @@
  * You should have received a copy of the GNU Affero General Public License
  * along with this program. If not, see <http://www.gnu.org/licenses/>.
  */
+
 import AbstractValue from './abstractValue.js'
 import BinaryValue from './binaryValue.js'
 import DurationValue from './durationValue.js'
